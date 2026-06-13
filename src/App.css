@@ -1,0 +1,449 @@
+/* === Global Styles === */
+body {
+  margin: 0;
+  background-color: rgb(7, 7, 7);
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  color: white;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+/* === Navbar Styles === */
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  max-width: 1250px;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.navbar:hover {
+  background: #56564342;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* === Logo === */
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #d8db34;
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* === Center Navigation === */
+.center-nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex: 2;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #f0eaea;
+  font-weight: 550;
+  transition: all 0.3s ease;
+  padding: 5px;
+}
+
+.nav-link:hover {
+  color: #d8db34;
+  transform: translateY(-5px);
+}
+
+/* === Right Navigation Buttons === */
+.right-nav {
+  display: flex;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.register-btn {
+  background-color: #d8db34;
+  color: rgb(13, 13, 13);
+  padding: 8px 15px;
+  border-radius: 15px;
+  text-decoration: none;
+  margin-left: 10px;
+  transition: all 0.3s ease-in;
+}
+
+.register-btn:hover {
+  background-color: #d8db34d7;
+  box-shadow: 0 0 10px #e7ea07;
+}
+
+/* CAST VOTE BUTTON → Animated */
+.register-btn-vote {
+  background-color: rgb(9, 225, 236);
+  color: black;
+  font-size: 18px;             /* Bigger text */
+  font-weight: bold;           /* Bolder look */
+  padding: 12px 25px;          /* Bigger button */
+  border-radius: 12px;         /* Slightly rounder corners */
+  text-decoration: none;
+  margin-left: 12px;
+  transition: all 0.3s ease-in-out;
+  display: inline-block;
+  animation: voteBounce 1.5s infinite alternate;
+}
+
+/* Bounce animation + color pulsing */
+@keyframes voteBounce {
+  0% {
+    transform: scale(1);
+    background-color: rgb(9, 225, 236);
+  }
+  50% {
+    transform: scale(1.1) translateY(-4px);
+    background-color: rgb(0, 200, 210);
+  }
+  100% {
+    transform: scale(1);
+    background-color: rgb(9, 225, 236);
+  }
+}
+
+/* On hover → stronger glow, stop bounce */
+.register-btn-vote:hover {
+  background-color: rgb(0, 180, 200);
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 180, 200, 0.6);
+  transform: scale(1.15);
+  animation: none; /* pause bounce on hover */
+}
+
+
+/* VIEW BUTTON → Normal with hover */
+.register-btn-view {
+  background-color: #b1db34;
+  color: rgb(13, 13, 13);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  margin-left: 10px;
+  display: inline-block;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Simple hover effect */
+.register-btn-view:hover {
+  background-color: #ffcc00;
+  color: #000;
+  box-shadow: 0 0 15px #ffcc00;
+  transform: translateY(-2px);
+}
+
+
+
+/* === Hero Section === */
+.electra-container {
+  margin-top: 60px; /* Space for fixed navbar */
+  width: 100%;
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  min-height: calc(100vh - 100px);
+}
+
+/* Left side content */
+.left-box {
+  width: 65%;
+  color: whitesmoke;
+}
+
+/* Intro Box with Hover Glow */
+.intro {
+  padding: 25px;
+  border: 1px solid #d8db34cc;
+  border-radius: 20px;
+  transition: box-shadow 0.3s ease-in;
+}
+
+.intro:hover {
+  box-shadow: 0 0 10px 5px #b0b2374e;
+}
+
+/* Right side image box */
+.right-box {
+  /background: #f12828;/
+  width: 35%;
+  flex: 1;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+
+/* Image inside hero */
+.right-box img {
+  width: 300px;
+  max-width: 300px;
+  height: 300px;
+}
+
+/* Hero Quote */
+#Quote {
+  color: #d8db34d1;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: #d8db34;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    height: auto;
+    padding: 20px;
+  }
+
+  .center-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo,
+  .right-nav {
+    justify-content: center;
+  }
+
+  .electra-container {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .left-box {
+    width: 100%;
+  }
+
+  .right-box {
+    display: none;
+  }
+}
+
+/* Features section placeholder */
+.features-container {
+  height: 800px;
+  color: whitesmoke;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+#headingf {
+  text-align: center;
+  font-size: 48px;
+  margin: 20px auto;
+  color:#d8db34;
+}
+h1 {
+  text-align: center;
+  color: #818064;
+  margin-bottom: 50px;
+  font-size: 2.5rem;
+}
+h2 {
+  text-align: center;
+  color: #c4c647b2;
+  margin-bottom: 60px;
+  font-weight: 300;
+}
+        
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+        
+        .feature-card {
+            background: #080505;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 2px solid #dde02c96;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 3px #d9dc2d86;
+        }
+        
+        .feature-card::before {
+           
+            background-color: transparent;
+        color: #a9c33f;
+        border: 2px solid #dde02c96;
+        box-shadow:  0 0 3px #d9dc2d86;
+        }
+        
+        .feature-card:hover {
+            transform:translateY(5px);
+            box-shadow: 0 0 15px #d9dc2d86;;
+        }
+        
+        .feature-card:hover::before {
+            opacity: 1;
+            box-shadow: 0 0 20px rgba(219, 191, 52, 0.6);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #cddb34;
+        }
+        
+        .feature-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #504c2c;
+        }
+        
+        .feature-desc {
+            color: #8d8d7f;
+            line-height: 1.6;
+        }
+
+/* FAQ Container*/
+.faq-container {  
+  margin: 30px 30px;
+  padding: 20px;
+  border: 1px solid #ada226;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(239, 227, 4, 0.485)
+}
+#strong1{
+  font-size: 1.5rem;
+  color: #756b22;
+  text-align: center;
+}
+
+
+/*Review Styling*/
+.reviews-section {
+  padding: 80px 40px;
+  color: #f0f0f0;
+  text-align: center;
+}
+
+.reviews-heading {
+  font-size: 3.5rem;
+  color: #d8db34;
+  margin-bottom: 10px;
+}
+
+.reviews-subheading {
+  font-size: 1.8rem;
+  color: #c0c0c0;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.testimonial-card {
+  display: flex;
+  background-color: #27272662;
+  border-radius: 20px;
+  padding: 40px;
+  gap: 40px;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0 0 30px rgba(216, 219, 52, 0.1);
+  flex-wrap: wrap;
+  animation: slideFade 0.6s ease-in-out;
+}
+
+@keyframes slideFade {
+  0% {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.testimonial-text {
+  flex: 1;
+  text-align: left;
+}
+
+.testimonial-text h3 {
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.testimonial-text p {
+  font-size: 1rem;
+  color: #ddd;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.testimonial-user img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #d8db34;
+}
+
+.user-role {
+  font-size: 0.9rem;
+  color: #aaaaaa;
+}
+
+.testimonial-image {
+  flex: 1;
+  text-align: center;
+}
+
+.testimonial-image img {
+  max-width: 220px;
+  width: 100%;
+  border-radius: 20px;
+  border: 3px solid #d8db34;
+}
+

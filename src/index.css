@@ -1,0 +1,103 @@
+/*
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: rgb(6, 6, 6);
+}
+
+.navbar {
+  position: fixed;
+  left: 50%;
+  top: 20px;
+  transform: translateX(-50%);
+  width: 95%;
+  max-width: 1250px;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+.navbar:hover {
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+/* Logo - Left Side 
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #cdcf62;
+    flex: 1; /* Takes minimal required space *
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 50px;
+}
+/* Center Navigation Links 
+.center-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex: 2; /* Takes more space to push register right */
+
+
+/* Right-Aligned Register Button 
+.right-nav {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1; /* Takes minimal required space *
+}
+.nav-link {
+    text-decoration: none;
+    color: #f0eaea;
+    font-weight: 550;
+    padding: 5px 0;
+    transition: color 0.5s;
+}
+
+.nav-link:hover {
+    color: #3498db;
+}
+
+
+/* Register Button Styling *
+.register-btn {
+    background-color: #3498db;
+    color: rgb(13, 13, 13);
+    padding: 8px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.9);
+}
+
+
+.register-btn:hover {
+    background-color: #3180b4;;
+}
+
+/* Responsive Adjustments *
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .center-nav {
+        order: 2;
+        flex-wrap: wrap;
+    }
+    .logo, .right-nav {
+        justify-content: center;
+    }
+}
+
+*/
